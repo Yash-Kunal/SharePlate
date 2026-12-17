@@ -1,5 +1,5 @@
 /* eslint-disable @typescript-eslint/no-explicit-any, prefer-const, @typescript-eslint/no-unused-vars */
-import '@testing-library/jest-dom';
+import '@testing-library/jest-dom/vitest';
 
 // ── Global Module Mocks ─────────────────────────────────
 
